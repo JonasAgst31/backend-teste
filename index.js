@@ -5,7 +5,7 @@ const app = express();
 
 // Configura o CORS para aceitar o domínio do front
 app.use(cors({
-  origin: "https://meu-front.vercel.app" // vamos trocar depois pelo link real do Vercel
+  origin: "https://frontend-teste-b1ut.vercel.app"
 }));
 
 app.get("/api/saudacao", (req, res) => {
